@@ -1,0 +1,32 @@
+-- =====================================================
+-- SQL LEARNING JOURNEY
+-- TOPIC 01: DATABASE AND TABLE BASICS
+-- TOOL: MYSQL WORKBENCH
+-- =====================================================
+
+-- 1. CREATE DATABASE
+CREATE DATABASE IF NOT EXISTS college;
+
+-- 2. DISPLAY ALL DATABASES
+SHOW DATABASES;
+
+-- 3. SELECT DATABASE
+USE college;
+
+-- 4. CREATE STUDENT TABLE
+CREATE TABLE IF NOT EXISTS student (
+    rollno INT PRIMARY KEY,
+    name VARCHAR(50),
+    age INT NOT NULL
+);
+
+-- 5. DISPLAY ALL TABLES
+SHOW TABLES;
+
+-- 6. DISPLAY TABLE STRUCTURE
+DESCRIBE student;
+
+-- 7. DISPLAY TABLE DATA
+SELECT * FROM student;
+
+-- END OF TOPIC 01
